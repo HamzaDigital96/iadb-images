@@ -1,0 +1,72 @@
+<div id="iadbAdCalc" class="iadb-adcalc">
+<style>
+#iadbAdCalc{--b:#18a7d6;--g:#19c37d;--ink:#12262f;font-family:inherit;background:#f4f7f9;border:2px solid #dde6ea;border-radius:20px;padding:24px;margin:24px 0;color:var(--ink);line-height:1.5}
+#iadbAdCalc h3{margin:0 0 6px;font-size:1.35rem}
+#iadbAdCalc .sub{margin:0 0 18px;color:#35505c;font-size:1rem}
+#iadbAdCalc .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){#iadbAdCalc .row{grid-template-columns:1fr}}
+#iadbAdCalc label{display:block;font-weight:700;font-size:1rem;margin-bottom:6px}
+#iadbAdCalc input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:1.1rem;border:2px solid #b9cbd3;border-radius:12px;background:#fff;color:var(--ink)}
+#iadbAdCalc input:focus{outline:3px solid #8fd8f0;border-color:var(--b)}
+#iadbAdCalc .hint{font-size:.9rem;color:#4d6570;margin-top:4px}
+#iadbAdCalc .btns{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 6px}
+#iadbAdCalc button{font-size:1.05rem;font-weight:800;padding:12px 24px;border-radius:12px;border:2px solid var(--b);cursor:pointer}
+#iadbAdCalc .go{background:var(--b);color:#fff}
+#iadbAdCalc .clr{background:#fff;color:var(--ink)}
+#iadbAdCalc .msg{color:#a43b00;font-weight:700;margin:8px 0 0;min-height:1.4em}
+#iadbAdCalc .out{display:none;margin-top:14px}
+#iadbAdCalc .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:760px){#iadbAdCalc .grid{grid-template-columns:1fr 1fr}}
+#iadbAdCalc .m{background:#fff;border:2px solid #dde6ea;border-top:8px solid var(--g);border-radius:14px;padding:12px}
+#iadbAdCalc .m span{display:block;font-size:.85rem;color:#4d6570;font-weight:700}
+#iadbAdCalc .m b{display:block;font-size:1.25rem;margin-top:4px;word-break:break-word}
+#iadbAdCalc .f{margin-top:14px;font-size:.95rem;background:#fff;border-radius:12px;padding:12px 14px;border:2px dashed #b9cbd3}
+#iadbAdCalc .f code{display:block;white-space:normal}
+#iadbAdCalc .priv{font-size:.9rem;color:#4d6570;margin:14px 0 0}
+</style>
+<h3>Calculadora: quanto custa ficar sem anúncios</h3>
+<p class="sub">Digite os preços mensais que aparecem no seu app. Os valores são seus, não existe nenhum preço preenchido. Estimativa de custo, não conselho para assinar.</p>
+<form id="iadbAdForm" novalidate>
+<div class="row">
+<div><label for="iadbAdNovo">Plano que você está considerando (R$ por mês)</label><input id="iadbAdNovo" inputmode="decimal" autocomplete="off" placeholder="Ex.: digite o valor do app"><div class="hint">Use vírgula ou ponto para os centavos.</div></div>
+<div><label for="iadbAdAtual">Plano que você usa hoje (R$ por mês)</label><input id="iadbAdAtual" inputmode="decimal" autocomplete="off" placeholder="Deixe vazio se usa o gratuito"><div class="hint">Vazio conta como R$ 0,00.</div></div>
+</div>
+<div class="btns"><button type="submit" class="go">Calcular</button><button type="button" class="clr" id="iadbAdLimpar">Limpar</button></div>
+<p class="msg" id="iadbAdMsg" role="alert"></p>
+</form>
+<div class="out" id="iadbAdOut" aria-live="polite">
+<div class="grid">
+<div class="m"><span>Custo por mês</span><b id="iadbAdM"></b></div>
+<div class="m"><span>Custo por ano</span><b id="iadbAdA"></b></div>
+<div class="m"><span>Custo por dia</span><b id="iadbAdD"></b></div>
+<div class="m"><span>Diferença por ano contra o plano de hoje</span><b id="iadbAdDif"></b></div>
+</div>
+<div class="f"><b>Fórmulas usadas</b>
+<code>Custo por ano = preço mensal × 12</code>
+<code>Custo por dia = preço mensal ÷ 30</code>
+<code>Diferença por ano = (preço mensal do novo plano menos preço mensal do plano de hoje) × 12</code></div>
+</div>
+<p class="priv">Tudo é calculado no seu navegador. Nada do que você digita é enviado ou guardado.</p>
+<script>
+(function(){
+var f=document.getElementById('iadbAdForm');if(!f)return;
+var n=document.getElementById('iadbAdNovo'),a=document.getElementById('iadbAdAtual'),msg=document.getElementById('iadbAdMsg'),out=document.getElementById('iadbAdOut');
+function num(s){s=String(s||'').replace(/R\$/gi,'').replace(/\s/g,'');if(s==='')return 0;if(s.indexOf(',')>-1){s=s.replace(/\./g,'').replace(',','.');}else if((s.match(/\./g)||[]).length>1){s=s.replace(/\./g,'');}
+if(!/^-?\d+(\.\d+)?$/.test(s))return NaN;return parseFloat(s);}
+function brl(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});}
+function go(e){if(e)e.preventDefault();msg.textContent='';out.style.display='none';
+if(String(n.value).trim()===''){msg.textContent='Digite o preço mensal do plano que você está considerando.';n.focus();return;}
+var p=num(n.value),q=num(a.value);
+if(isNaN(p)||isNaN(q)){msg.textContent='Use apenas números, por exemplo 99,90.';return;}
+if(p<0||q<0){msg.textContent='Os preços não podem ser negativos.';return;}
+if(p>1000000||q>1000000){msg.textContent='Valor muito alto. Confira o preço digitado.';return;}
+document.getElementById('iadbAdM').textContent=brl(p);
+document.getElementById('iadbAdA').textContent=brl(p*12);
+document.getElementById('iadbAdD').textContent=brl(p/30);
+var d=(p-q)*12;document.getElementById('iadbAdDif').textContent=(d>0?'+ ':d<0?'- ':'')+brl(Math.abs(d));
+out.style.display='block';}
+f.addEventListener('submit',go);
+document.getElementById('iadbAdLimpar').addEventListener('click',function(){n.value='';a.value='';msg.textContent='';out.style.display='none';n.focus();});
+})();
+</script>
+</div>
