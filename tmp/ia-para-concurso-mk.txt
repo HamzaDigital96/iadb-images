@@ -1,0 +1,140 @@
+PA|**Resposta rápida:** IA para concurso funciona melhor como treinadora, não como fonte. Use em 5 etapas: (1) envie o edital e peça a lista de matérias com o peso de cada uma; (2) monte o cronograma pelo peso, com a calculadora grátis desta página; (3) peça explicações com exemplo e contraexemplo; (4) resolva questões no estilo da sua banca **antes** de ver a correção; (5) revise os erros em intervalos crescentes. Uma revisão de pesquisas em psicologia da educação classificou o autoteste e o estudo espaçado como as técnicas de maior utilidade, e a IA acelera as duas. A regra que protege sua nota: lei, súmula e prazo citados pela IA só valem depois de conferidos no Planalto ou no site do tribunal. Os planos gratuitos de ChatGPT, Gemini e Claude bastam para tudo isso.
+TOC|
+P|Quem estuda para concurso já tem material demais. O problema raramente é falta de conteúdo: é transformar um edital de dezenas de páginas em horas bem divididas, praticar do jeito que a banca cobra e não perder pontos por um artigo de lei decorado errado. É exatamente nesses três pontos que a inteligência artificial ajuda, e também onde ela pode atrapalhar se for usada como oráculo.
+P|Este guia mostra um método completo, do edital à prova, com prompts prontos, uma calculadora gratuita de horas por matéria e um protocolo de 3 passos para checar qualquer lei citada pela IA. Não testei este método em um concurso real e não vendo curso nenhum: o que está aqui se apoia em pesquisa sobre técnicas de estudo e nas páginas oficiais das ferramentas, com fontes e datas no final.
+H2|o-que-a-ia-faz-bem|O que a IA faz bem (e mal) no estudo para concurso
+P|Antes de abrir qualquer chat, vale separar as tarefas em que a IA economiza horas daquelas em que ela cria risco. A lógica é simples: modelos de linguagem são ótimos para reorganizar, explicar e gerar variações de um conteúdo, mas podem inventar detalhes com aparência de certeza. Em concurso, um detalhe errado (um prazo, uma exceção, um número de artigo) custa a questão.
+T|Onde a IA ajuda e onde exige cuidado no estudo para concurso
+R|Tarefa^Ajuda da IA^Cuidado necessário
+R|Organizar o edital em tópicos^Alta^Conferir se nenhum item do edital ficou de fora
+R|Montar cronograma^Alta^A conta de horas deve partir do seu tempo real
+R|Explicar teoria com exemplos^Alta^Pedir a fonte de cada afirmação técnica
+R|Criar questões no estilo da banca^Média^Questão gerada não é questão oficial
+R|Corrigir discursiva^Média^Comparar com o espelho de correção da banca
+R|Citar lei, súmula ou jurisprudência^Baixa^Conferir sempre no texto oficial
+P|Repare que a última linha é a mais perigosa justamente porque parece a mais útil. Se você só pudesse guardar uma regra deste artigo, seria esta: **a IA explica, a fonte oficial decide**. O passo a passo completo para conferir respostas de IA está no meu guia de [como conferir resposta de IA](https://iadobrasil.com/como-conferir-resposta-de-ia/).
+H2|metodo-5-etapas|Método de IA para concurso em 5 etapas
+P|O método abaixo segue a ordem natural da preparação. Cada etapa tem um objetivo, uma tarefa para a IA e um controle que fica com você. Ele foi montado em cima de duas técnicas que uma ampla revisão de pesquisas em psicologia cognitiva (Dunlosky e colegas, 2013) classificou como de alta utilidade: o **autoteste** (responder questões e se testar) e o **estudo espaçado** (distribuir o estudo ao longo do tempo). A mesma revisão apontou que reler e grifar, os hábitos mais comuns, não melhoram o desempenho de forma consistente.
+P|IMGPH-metodo
+HOW|Como usar IA para estudar para concurso em 5 etapas, do edital à prova.
+S|Organize o edital^Envie o PDF do edital a um assistente que responde com base nas fontes e peça a lista de matérias, tópicos e peso de cada uma.
+S|Monte o cronograma^Informe semanas até a prova e horas por semana e distribua as horas pelo peso e pelo seu nível em cada matéria.
+S|Estude a teoria^Peça explicações com exemplo, contraexemplo e a fonte de cada regra técnica.
+S|Resolva questões^Peça questões no estilo da sua banca com o gabarito escondido e responda antes de pedir a correção.
+S|Revise os erros^Guarde cada erro em um caderno ou flashcard e volte a ele em intervalos crescentes até a prova.
+P|Nas próximas seções, cada etapa vem com o prompt exato e o erro mais comum a evitar.
+H2|etapa-1-edital|Etapa 1: transformar o edital em lista de estudo com IA
+P|O edital é o único documento que define o que cai na sua prova. Por isso, a primeira tarefa da IA não é ensinar nada: é ler o edital com você e devolver uma estrutura organizada. Para isso, o ideal é usar um assistente que responda com base apenas nos arquivos enviados. O NotebookLM, do Google, faz isso: segundo a página de ajuda oficial, ele aceita PDFs, sites, vídeos do YouTube e outros arquivos e responde com citações que apontam para o trecho da fonte. Expliquei o uso completo dele no guia de [NotebookLM para estudar com IA](https://iadobrasil.com/notebooklm-gemini-notebook-como-usar/).
+H3|O prompt da etapa 1
+P|Copie e adapte: "Com base apenas no edital enviado, liste todas as matérias do cargo [nome do cargo], com os tópicos de cada uma exatamente como aparecem no edital. Ao lado de cada matéria, informe o número de questões ou pontos e se ela é eliminatória. Indique a página de onde tirou cada informação. Se algo não estiver no edital, escreva não consta."
+P|O trecho "não consta" é o que impede a IA de completar lacunas com suposições. E a indicação de página permite que você confira em segundos.
+H3|O controle que fica com você
+UL|
+LI|Abra o edital e confira se o número de matérias bate com a lista da IA.
+LI|Confira o peso de pelo menos duas matérias por amostragem.
+LI|Anote as datas (inscrição, prova, recursos) direto do edital, não da resposta da IA.
+P|Esse conferimento leva poucos minutos e evita o erro mais caro da preparação inteira: estudar um tópico que não cai ou pular um que cai.
+H2|etapa-2-cronograma|Etapa 2: cronograma com IA e peso das matérias
+P|Cronogramas genéricos dividem as horas por igual entre as matérias. O problema é que a prova não divide os pontos por igual. A forma mais racional de distribuir o tempo combina duas coisas: o **peso** da matéria no edital e o seu **nível** atual nela. Uma matéria com muitas questões em que você está fraco merece mais horas do que uma matéria leve que você já domina.
+P|Montei uma calculadora gratuita para fazer essa conta sem depender do humor do chat. Ela roda no seu navegador e não envia nenhum dado. Preencha com os números do seu edital:
+P|CALCPH
+P|O resultado mostra as horas totais e as horas por semana de cada matéria, além de reservar uma fatia para revisão e simulados. O fator de nível (1, 2 ou 3) é um critério meu, não uma regra científica: ele apenas aumenta a prioridade de quem está fraco. Se preferir outro critério, mude os níveis e recalcule.
+H3|Como usar a IA depois da calculadora
+P|Com as horas por matéria em mãos, peça ao chat que transforme isso em agenda: "Tenho [X] horas por semana, distribuídas assim: [cole a tabela]. Estudo de segunda a sexta à noite e sábado de manhã. Monte uma agenda semanal alternando matérias, sem repetir a mesma matéria duas vezes seguidas no mesmo dia, e reserve o sábado para questões e revisão."
+P|Alternar matérias tem respaldo na mesma revisão de pesquisas citada acima, que classificou a prática intercalada como de utilidade moderada. E reservar um bloco fixo para questões garante que o autoteste não fique para depois.
+H2|etapa-3-teoria|Etapa 3: estudar a teoria com IA sem decorar resposta pronta
+P|Aqui está a armadilha mais comum: pedir à IA um resumo e reler o resumo. Isso parece produtivo, mas é exatamente o hábito de reler que a pesquisa aponta como pouco eficaz. A forma útil de usar a IA na teoria é fazer com que **você** trabalhe o conteúdo.
+H3|Três formas de usar a IA na teoria
+OL|
+LI|**Exemplo e contraexemplo:** "Explique [conceito] em linguagem simples, dê um exemplo que se encaixa e um caso parecido que não se encaixa, e diga por quê."
+LI|**Explique de volta:** escreva com suas palavras o que entendeu e peça: "Aponte o que está errado ou incompleto na minha explicação, sem reescrever tudo."
+LI|**Pergunta do porquê:** "Por que essa regra existe? Qual problema ela resolve?" Entender a lógica ajuda a lembrar a exceção na hora da prova.
+P|A segunda forma é a mais valiosa, porque transforma a IA em revisora da sua compreensão. A revisão de Dunlosky e colegas classificou a autoexplicação como técnica de utilidade moderada, e a IA dá o retorno imediato que falta quando se estuda sozinho.
+H3|Videoaulas e aulas gravadas
+P|Se você estuda por videoaula, a IA também ajuda a transformar o conteúdo falado em texto pesquisável. Mostrei como fazer isso de graça no guia de [transcrever áudio em texto com IA](https://iadobrasil.com/transcrever-audio-em-texto-com-ia-gratis/). Use a transcrição para criar perguntas, não para reler.
+H2|etapa-4-questoes|Etapa 4: questões de concurso com IA no estilo da banca
+P|Resolver questões é o centro da preparação, e o ponto em que mais gente usa a IA ao contrário. O erro é colar a questão e pedir a resposta. O certo é **responder primeiro e só depois pedir a correção**. É isso que transforma a atividade em autoteste, a técnica mais bem avaliada na revisão citada.
+H3|O prompt das questões
+P|"Crie 5 questões de múltipla escolha sobre [tópico do edital], no estilo da banca [nome da banca], com nível de dificuldade de prova. Mostre apenas os enunciados e as alternativas. Não mostre o gabarito até eu enviar minhas respostas. Depois, corrija cada uma e explique por que cada alternativa errada está errada."
+P|Pedir a explicação das alternativas erradas vale ouro: é nelas que a banca esconde as pegadinhas. Se a sua prova usa itens de certo ou errado, adapte o pedido e confira no edital se existe desconto por resposta errada, porque isso muda a estratégia de chute.
+H3|Questão gerada não é questão oficial
+P|Questões criadas pela IA servem para treino de conteúdo, mas não substituem as provas anteriores da sua banca. As provas oficiais mostram o vocabulário, o tamanho dos enunciados e os temas preferidos. Use as duas: provas anteriores para entender o estilo, questões da IA para multiplicar o treino nos tópicos em que você erra.
+H3|Discursiva e redação: como pedir correção útil
+P|Para a prova discursiva, envie o texto junto com os critérios de correção publicados no edital ou no espelho de prova anterior: "Corrija esta resposta usando apenas estes critérios: [cole os critérios]. Para cada critério, diga se atendi, atendi em parte ou não atendi, e cite o trecho do meu texto. Não reescreva a resposta inteira." A nota que a IA der não é a nota da banca: o valor está no apontamento dos critérios que faltaram.
+H2|etapa-5-revisao|Etapa 5: revisão espaçada e flashcards com IA
+P|Estudar espaçado significa voltar ao mesmo conteúdo várias vezes, com intervalos cada vez maiores, em vez de estudar tudo de uma vez. A revisão de pesquisas de 2013 classificou essa técnica, junto com o autoteste, como de alta utilidade. Na prática, a IA ajuda a produzir o material de revisão rapidamente.
+H3|Flashcards a partir dos seus erros
+P|Junte as questões que você errou na semana e peça: "Transforme estes erros em flashcards de pergunta e resposta curtos. Um conceito por cartão. A resposta deve ter no máximo duas linhas." Cartões feitos a partir dos próprios erros atacam exatamente o que você ainda não sabe.
+H3|Um calendário simples de revisão
+P|Uma regra prática como ponto de partida: revisar um conteúdo no dia seguinte, depois uma semana depois e depois um mês depois. Esses intervalos são um critério meu, não um número validado para concursos; o princípio que tem respaldo é aumentar o intervalo a cada revisão. Peça à IA para marcar essas datas na sua agenda semanal.
+H2|conferir-lei|Como conferir lei e jurisprudência citada pela IA
+P|Em matérias jurídicas, a IA pode citar um artigo com o número errado, misturar a redação antiga com a nova ou atribuir a um tribunal uma tese que ele não fixou. Como a prova cobra a letra da lei, esse tipo de erro custa caro. O protocolo abaixo leva poucos minutos por consulta.
+P|IMGPH-lei
+OL|
+LI|**Peça a fonte exata:** "Indique o número da lei, o artigo e o inciso de onde vem essa regra." Sem referência precisa, trate a resposta como hipótese.
+LI|**Abra o texto oficial:** leis federais estão no portal de legislação do Planalto, com a redação atualizada e as alterações marcadas. Para jurisprudência do STF, use a pesquisa no portal oficial do tribunal.
+LI|**Compare e anote:** se o texto oficial for diferente, vale o oficial. Anote a divergência no seu caderno de erros; ela costuma virar questão.
+P|Esse cuidado vale também para súmulas, prazos processuais e valores de multas. Quando houver dúvida sobre qual versão a banca vai cobrar, a referência é a data de publicação do edital e o que ele diz sobre legislação superveniente.
+H2|qual-ia-gratis|IA grátis para concurso: qual usar em cada etapa
+P|Não existe uma melhor IA para concurso em geral. Existe a ferramenta mais adequada para cada tarefa. Na data em que escrevi (19/12/2026), ChatGPT, Gemini e Claude tinham planos gratuitos listados em suas páginas oficiais de preços, e o NotebookLM respondia com base nas fontes enviadas. Os limites de uso dos planos gratuitos mudam com frequência, por isso não reproduzo números aqui: confira nas páginas oficiais listadas nas fontes.
+P|IMGPH-gratis
+T|Escolha da IA por etapa do estudo para concurso
+R|Etapa^Tipo de ferramenta^Por quê
+R|Ler edital e PDFs próprios^Assistente que responde só com base nas fontes^Reduz respostas fora do documento e mostra citações
+R|Cronograma^Calculadora desta página mais qualquer chat gratuito^A conta é fixa; o chat só organiza a agenda
+R|Teoria^Qualquer chat gratuito^O que importa é o tipo de pergunta, não a marca
+R|Questões e correção^Qualquer chat gratuito^Funciona com o gabarito escondido até você responder
+R|Lei e jurisprudência^Sites oficiais (Planalto, tribunais)^A IA não substitui o texto vigente
+P|Se você quer comparar os assistentes para estudo em detalhe, já fiz essa análise na seção [NotebookLM, ChatGPT ou Gemini: qual usar para estudar](https://iadobrasil.com/notebooklm-gemini-notebook-como-usar/#comparacao). E se quiser aprender a usar IA com mais profundidade antes da preparação, reuni opções em [cursos de IA grátis com certificado](https://iadobrasil.com/curso-de-ia-gratis-com-certificado/).
+H3|Cuidado com dados pessoais
+P|Evite enviar documentos com CPF, número de inscrição ou dados de outras pessoas. Para entender o que cada serviço faz com o que você envia, veja meu guia sobre [privacidade no ChatGPT, Gemini e Claude](https://iadobrasil.com/privacidade-chatgpt-gemini-claude/).
+H2|prompts-prontos|Prompts de IA para concurso prontos para copiar
+P|Os prompts abaixo cobrem a preparação inteira. Troque o que está entre colchetes pelos seus dados.
+T|Prompts para estudar para concurso com IA
+R|Objetivo^Prompt
+R|Mapa do edital^Com base apenas no edital enviado, liste matérias, tópicos e peso de cada uma, indicando a página. Se algo não estiver no edital, escreva não consta.
+R|Diagnóstico^Faça 10 perguntas rápidas sobre [matéria], uma de cada vez, e no final diga quais tópicos eu preciso estudar primeiro.
+R|Explicação^Explique [conceito] com um exemplo, um contraexemplo e a fonte da regra.
+R|Revisar minha explicação^Aponte o que está errado ou incompleto no que escrevi, sem reescrever tudo: [seu texto].
+R|Questões^Crie 5 questões no estilo da banca [nome] sobre [tópico], sem gabarito até eu responder.
+R|Pegadinhas^Liste as exceções e detalhes de [tema] que mais costumam virar pegadinha em prova, com a fonte de cada um.
+R|Discursiva^Corrija minha resposta usando apenas estes critérios: [critérios]. Cite o trecho do meu texto em cada item.
+R|Flashcards^Transforme estes erros em flashcards curtos, um conceito por cartão: [erros].
+R|Véspera^Faça um simulado de 10 questões misturando os tópicos em que eu mais errei: [lista].
+P|O prompt de diagnóstico funciona bem no início de cada matéria: em poucos minutos ele mostra onde você está e ajuda a definir o nível na calculadora.
+H2|erros-comuns|Erros que custam pontos ao usar IA para concurso
+P|IMGPH-erros
+UL|
+LI|**Decorar lei a partir da resposta da IA.** A redação pode estar desatualizada ou errada. Confira sempre no texto oficial.
+LI|**Ler a correção antes de tentar.** Sem tentativa própria, não há autoteste, e o ganho de memória cai.
+LI|**Pedir questões sem dizer a banca.** Cada banca tem um estilo; sem essa informação, a IA gera questões genéricas.
+LI|**Usar cronograma com horas iguais para tudo.** O peso das matérias no edital deve orientar a divisão do tempo.
+LI|**Subir material pirata.** Apostilas e cursos têm direitos autorais protegidos pela Lei 9.610/1998. Use seu próprio material, provas públicas e textos de lei.
+LI|**Trocar o estudo pela conversa.** Passar horas conversando com o chat parece estudo, mas a medida real é quantas questões você resolveu e acertou.
+H2|nao-confirmado|O que ainda não foi confirmado
+UL|
+LI|**Ganho de nota com IA em concursos brasileiros:** não encontrei estudo que mediu isso. A recomendação deste guia vem de pesquisas sobre técnicas de estudo em geral, não de testes com candidatos.
+LI|**Qualidade das questões geradas por banca:** a IA imita o estilo, mas não há garantia de que reproduza o nível real das provas. Use provas anteriores como referência.
+LI|**Limites dos planos gratuitos:** mudam com frequência e variam por país e por conta. Confira na página oficial antes de planejar a semana.
+LI|**Intervalos ideais de revisão para concurso:** o princípio do espaçamento tem respaldo, mas os intervalos exatos sugeridos aqui são um critério prático meu.
+P|METODOPH
+FAQ|
+Q|Qual a melhor IA para concurso?^Não existe uma melhor IA para concurso em todas as tarefas. Para ler o edital e seus PDFs, um assistente que responde só com base nas fontes enviadas reduz erros. Para teoria, questões e correção, qualquer chat gratuito funciona bem se você usar os prompts certos. Para lei e jurisprudência, a referência é sempre o site oficial.
+Q|Existe IA grátis para estudar para concurso?^Sim. Em 19/12/2026, ChatGPT, Gemini e Claude tinham planos gratuitos listados em suas páginas oficiais de preços. Os limites de uso mudam com frequência, então confira na página de cada serviço.
+Q|Posso usar o ChatGPT para estudar para concurso?^Pode, desde que use para treinar e não como fonte final. Peça explicações com exemplo, crie questões no estilo da banca com o gabarito escondido e confira qualquer lei citada no portal do Planalto.
+Q|Posso enviar os PDFs do edital e das apostilas para a IA?^O edital é público e pode ser enviado. Apostilas e materiais de cursos são protegidos por direitos autorais; use apenas material que você tem direito de usar e evite enviar documentos com dados pessoais.
+Q|A IA acerta questões de concurso?^Muitas vezes acerta, mas também erra com aparência de certeza, principalmente em detalhes de lei, prazos e exceções. Por isso a correção da IA deve ser conferida com o gabarito oficial e com o texto da lei.
+Q|Como fazer um cronograma de estudos para concurso com IA?^Liste as matérias e o peso de cada uma a partir do edital, distribua as horas pelo peso e pelo seu nível com a calculadora desta página e depois peça ao chat que organize essas horas em uma agenda semanal alternando matérias.
+Q|Posso confiar na lei que a IA cita?^Só depois de conferir. Peça o número da lei e do artigo, abra o texto no portal de legislação do Planalto e compare. Se houver diferença, vale o texto oficial.
+Q|A IA substitui cursinho para concurso?^Não substitui material de qualidade nem provas anteriores. Ela acelera a organização, a prática de questões e a revisão, mas o conteúdo precisa vir de fontes confiáveis.
+H2|fontes|Fontes
+UL|
+LI|[Improving Students' Learning With Effective Learning Techniques, Dunlosky e colegas, Psychological Science in the Public Interest, 2013](https://www.psychologicalscience.org/journals/pspi/1529100612453266/), consultado em 19/12/2026.
+LI|[All Study Strategies Not Created Equal, Kent State University](https://www.kent.edu/kent/news/success/all-study-strategies-not-created-equal-according-kent-state-researchers), consultado em 19/12/2026.
+LI|[Saiba mais sobre o Gemini Notebook, Ajuda do NotebookLM](https://support.google.com/notebooklm/answer/16164461?hl=pt-BR), consultado em 19/12/2026.
+LI|[Planos e preços do ChatGPT](https://chatgpt.com/pricing), consultado em 19/12/2026.
+LI|[Planos do Google Gemini](https://gemini.google/subscriptions/), consultado em 19/12/2026.
+LI|[Planos e preços do Claude](https://claude.com/pricing), consultado em 19/12/2026.
+LI|[Portal da Legislação, Presidência da República](https://www.planalto.gov.br/legislacao), consultado em 19/12/2026.
+LI|[Lei 9.610/1998, direitos autorais](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), consultado em 19/12/2026.
+LI|[Pesquisa de jurisprudência do STF](https://portal.stf.jus.br/jurisprudencia/), consultado em 19/12/2026.
