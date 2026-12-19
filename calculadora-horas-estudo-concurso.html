@@ -1,0 +1,64 @@
+<div id="iadb-cron" style="border:2px solid #18a7d6;border-radius:14px;padding:20px;margin:24px 0;background:#f6fbfd;font-family:inherit">
+<p style="margin:0 0 6px;font-weight:700;font-size:1.15em">Calculadora gratuita: horas de estudo por matéria</p>
+<p style="margin:0 0 14px;font-size:.95em">Preencha com os dados do seu edital. Nada é enviado: a conta roda no seu navegador.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px">
+<label style="flex:1;min-width:180px">Semanas até a prova<br><input id="cr-sem" type="number" min="1" step="1" style="width:100%;padding:8px"></label>
+<label style="flex:1;min-width:180px">Horas de estudo por semana<br><input id="cr-hs" type="number" min="1" step="0.5" style="width:100%;padding:8px"></label>
+<label style="flex:1;min-width:180px">% do tempo para revisão e simulados<br><input id="cr-rev" type="number" min="0" max="90" step="5" style="width:100%;padding:8px"></label>
+</div>
+<p style="margin:6px 0;font-weight:700">Matérias do edital (até 6)</p>
+<p style="margin:0 0 8px;font-size:.9em">Peso = número de questões ou pontos da matéria no edital. Nível: 1 para forte, 2 para médio, 3 para fraco.</p>
+<div id="cr-rows"></div>
+<div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+<button type="button" id="cr-calc" style="background:#19c37d;color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer">Calcular</button>
+<button type="button" id="cr-clear" style="background:#fff;color:#18a7d6;border:2px solid #18a7d6;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer">Limpar</button>
+</div>
+<div id="cr-out" style="margin-top:14px"></div>
+<p style="margin:14px 0 0;font-size:.85em">Fórmulas: horas totais = semanas x horas por semana. Horas para conteúdo = horas totais x (100 menos % de revisão) / 100. Cada matéria recebe horas para conteúdo x (peso x nível) / soma de (peso x nível). O nível é um critério meu: dobra ou triplica a prioridade de quem está fraco. Ajuste ao seu caso.</p>
+</div>
+<script>
+(function(){
+var box=document.getElementById('iadb-cron'); if(!box) return;
+var rows=document.getElementById('cr-rows');
+for(var i=0;i!==6;i++){
+ var d=document.createElement('div'); d.style.cssText='display:flex;gap:8px;margin-bottom:6px;flex-wrap:wrap';
+ var a=document.createElement('input'); a.placeholder='Matéria '+(i+1); a.className='cr-nome'; a.style.cssText='flex:3;min-width:140px;padding:7px';
+ var b=document.createElement('input'); b.type='number'; b.min='0'; b.placeholder='Peso'; b.className='cr-peso'; b.style.cssText='flex:1;min-width:70px;padding:7px';
+ var c=document.createElement('select'); c.className='cr-nivel'; c.style.cssText='flex:1;min-width:90px;padding:7px';
+ ['Nível','1 forte','2 médio','3 fraco'].forEach(function(t,k){ var o=document.createElement('option'); o.value=String(k); o.textContent=t; c.appendChild(o); });
+ d.appendChild(a); d.appendChild(b); d.appendChild(c); rows.appendChild(d);
+}
+function num(id){ var v=parseFloat(String(document.getElementById(id).value).replace(',','.')); return isNaN(v)?NaN:v; }
+function fmt(x){ return (Math.round(x*10)/10).toLocaleString('pt-BR'); }
+function msg(t){ document.getElementById('cr-out').innerHTML=''; var p=document.createElement('p'); p.style.cssText='color:#b42318;font-weight:700;margin:0'; p.textContent=t; document.getElementById('cr-out').appendChild(p); }
+document.getElementById('cr-calc').addEventListener('click',function(){
+ var s=num('cr-sem'), h=num('cr-hs'), r=num('cr-rev');
+ if(isNaN(s) || Math.sign(s)!==1){ msg('Informe o número de semanas (maior que zero).'); return; }
+ if(isNaN(h) || Math.sign(h)!==1){ msg('Informe as horas por semana (maior que zero).'); return; }
+ if(isNaN(r)) r=0;
+ if(Math.sign(r)===-1 || Math.max(r,90)!==90){ msg('A porcentagem de revisão deve ficar entre 0 e 90.'); return; }
+ var nomes=box.querySelectorAll('.cr-nome'), pesos=box.querySelectorAll('.cr-peso'), niveis=box.querySelectorAll('.cr-nivel');
+ var itens=[], soma=0;
+ for(var i=0;i!==6;i++){
+  var n=nomes[i].value.trim(), p=parseFloat(String(pesos[i].value).replace(',','.')), lv=parseInt(niveis[i].value,10);
+  if(!n) continue;
+  if(isNaN(p) || Math.sign(p)!==1){ msg('Informe um peso maior que zero para '+n+'.'); return; }
+  if(lv===0){ msg('Escolha o nível de '+n+'.'); return; }
+  itens.push({n:n,f:p*lv}); soma+=p*lv;
+ }
+ if(itens.length===0){ msg('Preencha pelo menos uma matéria.'); return; }
+ var tot=s*h, cont=tot*(100-r)/100, rev=tot-cont;
+ var out=document.getElementById('cr-out'); out.innerHTML='';
+ var t=document.createElement('table'); t.style.cssText='width:100%;border-collapse:collapse;font-size:.95em';
+ function row(c,head){ var tr=document.createElement('tr'); c.forEach(function(x){ var td=document.createElement(head?'th':'td'); td.textContent=x; td.style.cssText='border:1px solid #cfe3ec;padding:6px;text-align:left'; tr.appendChild(td); }); t.appendChild(tr); }
+ row(['Matéria','Horas no total','Horas por semana'],true);
+ itens.forEach(function(it){ var hh=cont*it.f/soma; row([it.n,fmt(hh),fmt(hh/s)]); });
+ row(['Revisão e simulados',fmt(rev),fmt(rev/s)]);
+ var p=document.createElement('p'); p.style.cssText='margin:0 0 8px;font-weight:700'; p.textContent='Total: '+fmt(tot)+' horas em '+fmt(s)+' semanas.';
+ out.appendChild(p); out.appendChild(t);
+});
+document.getElementById('cr-clear').addEventListener('click',function(){
+ box.querySelectorAll('input').forEach(function(x){ x.value=''; }); box.querySelectorAll('select').forEach(function(x){ x.value='0'; }); document.getElementById('cr-out').innerHTML='';
+});
+})();
+</script>
