@@ -1,0 +1,156 @@
+PA|**Resposta rápida:** o Muse Video 2 é o novo modelo de vídeo da Meta, anunciado em 16/12/2026 junto com o Muse Image 2. Ele cria clipes de até 30 segundos com áudio sincronizado à ação, junta várias cenas em uma história mais longa, estende um clipe mantendo movimento, luz e som e aceita imagens ou vídeos de referência para manter personagens e estilo. O Muse Image 2 melhora retratos, produtos, cartazes e ilustrações. Os dois aparecem no Muse e na Meta AI, com efeitos no Instagram e no Edits e criação de imagens no chat da Meta AI no WhatsApp. O preço publicado pela Meta vale só para desenvolvedores: US$ 0,08 por segundo de vídeo e US$ 0,01 por imagem na API. A Meta não informou países, preço para o público, limites de uso nem regras sobre o rosto de pessoas reais. Não testei a ferramenta.
+TOC|
+P|Se você chegou aqui querendo saber se já dá para criar vídeos com a IA da Meta, quanto custa e se funciona no Brasil, a resposta curta é: o modelo existe e está sendo liberado aos poucos, mas a Meta deixou de fora quase tudo o que um usuário brasileiro precisa saber antes de usar. Este guia separa o que está escrito nas páginas oficiais do que ainda é suposição, mostra como montar um pedido de vídeo em cenas e traz duas listas que não encontrei em outros textos em português: uma checagem de consentimento antes de usar a foto de alguém e sete perguntas para fazer antes de levar esses vídeos para anúncios.
+P|Um aviso importante logo de início: este artigo fala do Muse como **ferramenta de criação de vídeos e imagens**. O Muse como agente que faz compras e reservas pelo WhatsApp é outro uso, que expliquei no guia do [Muse da Meta no WhatsApp](https://iadobrasil.com/muse-da-meta/).
+H2|o-que-e-muse-video-2|O que são o Muse Video 2 e o Muse Image 2
+P|O Muse Video 2 e o Muse Image 2 são a segunda geração dos modelos de mídia da Meta. Segundo o anúncio oficial no Newsroom da empresa, publicado em 16/12/2026 e atualizado em 17/12/2026, eles alimentam novos recursos de criação e edição no Muse, na Meta AI, no Instagram, no Edits e no WhatsApp, e também ficam disponíveis para desenvolvedores pela Meta Model API e pelo Muse Code.
+P|Para entender o salto, vale lembrar o histórico. Segundo o Engadget (fonte secundária), o primeiro Muse Video estava apenas em prévia desde julho de 2026 e nunca chegou ao público geral. O Muse Video 2 é, portanto, o primeiro modelo de vídeo da Meta com liberação ampla anunciada.
+H3|O que o Muse Video 2 faz, segundo a Meta
+UL|
+LI|**Clipes de até 30 segundos** com áudio sincronizado ao que acontece na tela.
+LI|**Histórias em várias cenas:** para algo mais longo, o Muse cria clipes de cenas diferentes e junta tudo em um vídeo.
+LI|**Extensão de clipe:** a continuação mantém o movimento, a iluminação e o áudio do trecho anterior.
+LI|**Referências:** imagens ou vídeos de referência ajudam a manter os mesmos personagens e o mesmo estilo nas novas cenas.
+LI|**Aba Ideias:** predefinições, visuais e sugestões de história para começar.
+LI|**Compartilhamento** em conversas e feeds dos apps da Meta.
+H3|O que o Muse Image 2 faz, segundo a Meta
+P|O Muse Image 2 cria retratos, produtos, cartazes, lugares e ilustrações com realismo melhorado, segundo o Newsroom. A página de pesquisa da Meta descreve o modelo como o mais capaz da empresa para imagens, com detalhe fotorrealista e texto nítido. O recurso que mais chama atenção, porém, é a **edição por quadro-chave**, que explico em uma seção própria mais abaixo.
+H2|confirmado-x-nao-confirmado|Muse Video 2: o que está confirmado e o que a Meta não informou
+P|A tabela abaixo é o centro deste guia. Ela separa o que li nas páginas oficiais da Meta (consultadas em 19/12/2026 e 20/12/2026) do que a empresa simplesmente não publicou. Quando um dado não aparece em fonte oficial, eu escrevo "a Meta não informou" em vez de preencher o espaço com estimativa.
+P|IMGPH-confirmado
+T|Muse Video 2 e Muse Image 2: confirmado x não confirmado (consultado em 20/12/2026)
+R|Ponto^Situação^Fonte
+R|Clipes de até 30 segundos com áudio sincronizado^Confirmado^Newsroom da Meta
+R|Várias cenas juntadas em um vídeo^Confirmado^Newsroom da Meta
+R|Extensão mantendo movimento, luz e áudio^Confirmado^Newsroom da Meta
+R|Referências de imagem ou vídeo^Confirmado^Newsroom e Meta Research
+R|Edição por quadro-chave^Confirmado^Newsroom da Meta
+R|Marca d'água invisível Content Seal^Confirmado^Newsroom da Meta
+R|Preço na API: US$ 0,08 por segundo de vídeo e US$ 0,01 por imagem^Confirmado (só desenvolvedores)^Meta Research
+R|Disponível no Brasil^A Meta não informou^Nenhuma página oficial cita países
+R|Grátis ou pago para o público no app^A Meta não informou^Nenhuma página oficial
+R|Limites diários de uso^A Meta não informou^Nenhuma página oficial
+R|Regras para menores de idade^A Meta não informou^Nenhuma página oficial
+R|Regras sobre o rosto de pessoas reais^A Meta não informou^Nenhuma página oficial
+R|Resolução e formatos de tela no app^A Meta não informou^Não encontrei em página oficial
+P|**Resposta direta:** se a sua dúvida principal é "já posso usar de graça no Brasil?", a resposta honesta é que a Meta não publicou essa informação. O jeito mais seguro de descobrir é abrir o Muse ou a Meta AI na sua conta e ver se as opções de vídeo aparecem, sem pagar nada por fora.
+H2|qual-muse-para-cada-tarefa|Muse Video 2 ou Muse agente: qual produto para cada tarefa
+P|O nome "Muse" virou um guarda-chuva na Meta, e isso confunde. Há o Muse como **assistente que age por você** (compras, reservas, contas conectadas) e há os **modelos de criação**, que fazem vídeos e imagens. São intenções diferentes, com riscos diferentes. Montei esta tabela de decisão para você ir direto ao que precisa.
+P|IMGPH-decisao
+T|Qual parte do Muse usar para cada tarefa
+R|O que você quer fazer^O que usar^Onde ler mais
+R|Criar um clipe curto com som a partir de uma ideia^Muse Video 2, no Muse ou na Meta AI^Este guia
+R|Contar uma história em várias cenas^Muse Video 2 com referências de personagem^Este guia, seção de cenas
+R|Ajustar um momento exato de um vídeo^Edição por quadro-chave^Este guia, seção de edição
+R|Criar cartaz, foto de produto ou ilustração^Muse Image 2^Este guia, seção de imagens
+R|Transformar uma foto em vídeo curto para Stories^Efeito do Instagram com o novo modelo^Este guia, seção de onde aparece
+R|Comprar, reservar ou conectar contas pelo WhatsApp^Muse como agente^[Guia do Muse da Meta no WhatsApp](https://iadobrasil.com/muse-da-meta/)
+R|Gerar vídeos em volume dentro de um app próprio^Meta Model API ou Muse Code^Este guia, seção de preço
+P|Se a sua intenção é criar conteúdo, fique neste artigo. Se é delegar tarefas do dia a dia ao assistente, o outro guia responde melhor, inclusive sobre segurança de senhas e pagamentos.
+H2|onde-usar|Onde o Muse Video 2 e o Muse Image 2 aparecem
+P|A Meta listou os seguintes lugares no anúncio de 16/12/2026. A empresa também escreveu que em breve será possível criar com os novos modelos "em mais lugares" dos seus apps, sem dar data.
+T|Onde os novos modelos aparecem, segundo a Meta
+R|Lugar^O que muda
+R|Muse e Meta AI^Criação e edição de vídeos e imagens com os dois modelos
+R|Instagram^Transformar uma foto em vídeo curto estilizado para os Stories, com novos efeitos
+R|Edits^Novos efeitos de vídeo
+R|WhatsApp, Messenger e Instagram Direct^Criação e edição de imagens no chat da Meta AI com o novo modelo de imagem
+R|Meta Advantage+ creative^Geração de imagens com o Muse Image 2 para anunciantes
+R|Ads Creative Studio^Geração de vídeos para anunciantes
+R|Meta Model API e Muse Code^Acesso para desenvolvedores
+P|Repare em um detalhe: no WhatsApp, no Messenger e no Instagram Direct, o anúncio fala em **imagens** com o novo modelo, não em vídeos. Quem espera gerar clipes de 30 segundos direto na conversa do WhatsApp pode se decepcionar, pelo menos com o que foi anunciado até agora.
+H2|como-testar|Como testar o Muse Video 2 com segurança, passo a passo
+P|Os passos abaixo seguem apenas o que a Meta documentou. Não testei a ferramenta, então não descrevo botões nem telas: a interface pode mudar e varia por conta e país. A ideia é testar com material sem risco antes de investir tempo.
+HOW|Como testar o Muse Video 2 com segurança, usando apenas recursos documentados pela Meta.
+S|Confira se o recurso chegou à sua conta^Abra o Muse ou a Meta AI na sua conta e procure as opções de criação de vídeo. A Meta não publicou a lista de países, então a disponibilidade só se confirma no próprio app.
+S|Comece pela aba Ideias^Use uma predefinição da aba Ideias para ver o que o modelo faz sem precisar escrever um pedido longo.
+S|Use apenas imagens suas ou sem pessoas^Para o primeiro teste, prefira uma foto de objeto, paisagem ou desenho seu. Evite rostos de terceiros.
+S|Descreva uma cena curta^Peça um clipe simples, com um cenário, uma ação e um som. Clipes curtos facilitam avaliar o resultado.
+S|Estenda ou ajuste um momento^Se gostar, peça a extensão do clipe ou use a edição por quadro-chave para mudar um detalhe em um instante específico.
+S|Revise antes de compartilhar^Assista com som, confira se não há erro de texto, mão ou rosto e só então compartilhe. Lembre que o resultado leva a marca d'água invisível Content Seal.
+H2|pedido-em-cenas|Como montar um pedido de vídeo em várias cenas
+P|O recurso de várias cenas é o que diferencia o Muse Video 2 de um gerador de clipe único. Como a Meta não publicou um guia de pedidos no anúncio do Newsroom, os modelos abaixo são **meus**, baseados nos recursos que ela confirmou: cenas, referências, extensão e áudio sincronizado. Escreva em linguagem simples e descreva uma cena por linha.
+P|IMGPH-cenas
+H3|Modelo 1: vídeo curto de produto
+P|"Cena 1: uma caneca de cerâmica azul sobre uma mesa de madeira, luz da manhã entrando pela janela, som de café sendo servido. Cena 2: close no vapor saindo da caneca, câmera se aproximando devagar. Cena 3: a caneca vista de cima ao lado de um caderno aberto, som ambiente de cafeteria. Mantenha a mesma caneca e a mesma luz nas três cenas."
+H3|Modelo 2: história curta com personagem desenhado
+P|"Use a imagem de referência do personagem. Cena 1: o personagem acorda e abre a janela, som de pássaros. Cena 2: ele caminha por uma rua com feira, som de vozes ao fundo. Cena 3: ele senta em um banco e sorri, música calma. Mantenha o mesmo personagem e o mesmo estilo de desenho."
+H3|Modelo 3: abertura para vídeo de receita
+P|"Cena 1: ingredientes organizados sobre uma bancada clara, som de faca cortando. Cena 2: panela no fogo com óleo chiando. Cena 3: prato pronto girando devagar, sem texto na tela."
+P|Três cuidados que valem para qualquer modelo: peça que o modelo mantenha o mesmo objeto ou personagem entre as cenas (é para isso que servem as referências), descreva o som junto com a ação (o áudio é sincronizado ao que acontece) e evite pedir texto longo na tela, porque erros de texto são comuns em vídeo gerado por IA.
+H2|edicao-quadro-chave|Edição por quadro-chave e extensão de clipes
+P|A edição por quadro-chave é o recurso mais útil para quem publica conteúdo. Em vez de gerar o vídeo inteiro de novo, você escolhe um quadro-chave e descreve a mudança naquele instante. O exemplo dado pela Meta é pedir uma luz mais quente em um ponto e depois trocar para um plano aberto do ambiente.
+P|Na prática, isso muda o fluxo de trabalho. Antes, cada ajuste significava sortear um vídeo novo e torcer para o resto continuar igual. Com o quadro-chave, a correção fica localizada. Já a **extensão** resolve outro problema: quando um clipe termina cedo demais, a continuação gerada mantém o movimento, a luz e o áudio, segundo a Meta.
+P|Uma limitação que a Meta não detalhou é quantas edições ou extensões cabem em sequência antes de o resultado perder qualidade. Esse é um ponto para observar no seu próprio uso.
+H2|muse-image-2|Muse Image 2: o que muda na criação de imagens
+P|O Muse Image 2 é o modelo que você mais deve encontrar no dia a dia, porque é ele que chega ao chat da Meta AI no WhatsApp, no Messenger e no Instagram Direct. Segundo a Meta, o foco é realismo em retratos, produtos, cartazes, lugares e ilustrações, com texto mais nítido nas imagens.
+P|Um uso que a página de pesquisa da Meta sugere é preparar o terreno para o vídeo: criar primeiro a aparência de um personagem ou produto com o Muse Image 2 e depois usar essa imagem como referência no Muse Video 2. É a mesma lógica do Modelo 2 da seção anterior.
+P|Se você quer comparar com outras ferramentas gratuitas de imagem e vídeo, escrevi sobre o [Google Flow](https://iadobrasil.com/google-flow-o-que-e-preco-como-usar/). E para saber se uma imagem que circula por aí foi feita por IA, veja o guia de [como saber se uma imagem foi feita por IA](https://iadobrasil.com/como-saber-se-imagem-foi-feita-por-ia/).
+H2|quanto-custa|Muse Video 2 é grátis? Quanto custa na API, em reais
+P|**Resposta direta:** para o público, no app, a Meta não informou se o Muse Video 2 é grátis, pago ou limitado. O único preço oficial é o da API para desenvolvedores, publicado na página de pesquisa da Meta: US$ 0,08 por segundo de vídeo, valor que vale para o vídeo de entrada e o de saída, e US$ 0,01 por imagem do Muse Image 2.
+P|Para dar uma noção em reais, usei a cotação PTAX de venda do Banco Central de 18/12/2026, de R$ 5,6807 por dólar. A última coluna soma o IOF de 3,5% para compras internacionais com cartão, previsto no Decreto 12.499/2025. A multiplicação é minha; o banco ou a operadora do cartão pode usar outra cotação.
+T|Preço da API do Muse Video 2 e do Muse Image 2 em reais (PTAX 18/12/2026)
+R|Uso na API^Em dólar^Em reais^Em reais com IOF de 3,5%
+R|1 segundo de vídeo^US$ 0,08^R$ 0,45^R$ 0,47
+R|Clipe de 10 segundos^US$ 0,80^R$ 4,54^R$ 4,70
+R|Clipe de 30 segundos^US$ 2,40^R$ 13,63^R$ 14,11
+R|Editar um clipe de 30 segundos (30 s de entrada e 30 s de saída)^US$ 4,80^R$ 27,27^R$ 28,22
+R|1 imagem do Muse Image 2^US$ 0,01^R$ 0,06^R$ 0,06
+R|100 imagens do Muse Image 2^US$ 1,00^R$ 5,68^R$ 5,88
+P|A linha da edição merece atenção: como a Meta cobra o vídeo de entrada e o de saída, editar ou continuar um clipe custa mais do que gerar do zero. Quem pensa em usar a API em volume deve fazer essa conta antes. Para quem só quer testar no app, nada disso se aplica até a Meta divulgar as regras para o público.
+H2|direito-de-imagem|Direito de imagem, consentimento e Content Seal
+P|Esta é a seção que considero obrigatória antes de qualquer uso. Segundo o Engadget (fonte secundária), a primeira versão do Muse Image permitia marcar contas públicas do Instagram e gerar conteúdo usando a pessoa como referência, sem consentimento. A Meta desativou o recurso poucos dias depois, após críticas. O anúncio do Muse Video 2 não traz regras públicas sobre o uso do rosto de pessoas reais.
+P|IMGPH-consentimento
+H3|O que a lei brasileira diz (de forma geral)
+P|Não sou advogado e este trecho não é orientação jurídica. Dois textos oficiais ajudam a entender o cenário. O Código Civil, no artigo 20, prevê que o uso da imagem de uma pessoa pode ser proibido a pedido dela, sem prejuízo de indenização, quando atingir sua honra, boa fama ou respeitabilidade ou quando for para fins comerciais. Já a LGPD (Lei 13.709/2018) classifica dado biométrico vinculado a uma pessoa como dado pessoal sensível. Na dúvida sobre um caso concreto, procure um advogado.
+H3|Checagem de consentimento antes de usar a foto de alguém
+OL|
+LI|A pessoa autorizou por escrito o uso da imagem dela em vídeo gerado por IA?
+LI|Ela sabe onde o vídeo vai ser publicado e por quanto tempo?
+LI|O uso é comercial (anúncio, venda, divulgação de marca)? Se for, a autorização cobre isso?
+LI|A pessoa é menor de idade? Se for, não use, mesmo com autorização dos responsáveis, até a Meta publicar regras claras.
+LI|O vídeo coloca a pessoa dizendo ou fazendo algo que ela não disse ou fez? Se sim, não publique.
+LI|Você conseguiria apagar o vídeo de todos os lugares se ela pedir?
+P|Se qualquer resposta for "não" ou "não sei", troque a foto por um personagem desenhado, um produto ou uma pessoa que deu autorização explícita.
+H3|O que é o Content Seal
+P|Segundo a Meta, imagens e vídeos criados no Muse ou na Meta AI recebem o Content Seal, uma marca d'água invisível que ajuda a identificá-los como gerados por IA quando são compartilhados. Isso não substitui a transparência: se o vídeo pode confundir alguém, diga na legenda que ele foi feito com IA. Para entender o que cada serviço faz com os arquivos que você envia, veja meu guia sobre [privacidade no ChatGPT, Gemini e Claude](https://iadobrasil.com/privacidade-chatgpt-gemini-claude/), que traz o mesmo raciocínio para fotos e documentos.
+H2|antes-de-anunciar|7 perguntas antes de usar esses vídeos em anúncios
+P|A Meta anunciou que o Muse Image 2 gera imagens no Meta Advantage+ creative e que o Muse Video 2 gera vídeos no Ads Creative Studio. Para quem anuncia, isso pode economizar produção, mas também cria riscos novos. Não tenho dados de desempenho desses anúncios e não vou inventar nenhum. Em vez disso, estas são as perguntas que eu faria antes de colocar dinheiro:
+OL|
+LI|O vídeo mostra o produto real, sem recursos que ele não tem?
+LI|Há alguma pessoa real no vídeo, e existe autorização para uso comercial?
+LI|O texto na tela, se houver, está correto e sem erro de digitação gerado pela IA?
+LI|A peça cumpre as políticas de publicidade da Meta para a sua categoria de produto?
+LI|Você tem uma versão sem IA para comparar o resultado com os mesmos critérios e o mesmo orçamento?
+LI|Quem aprova a peça antes de ela ir ao ar, e com base em quais critérios?
+LI|Se um cliente perguntar se o vídeo foi feito com IA, qual é a resposta que a marca vai dar?
+P|Se o seu interesse é usar vídeos de IA em canais próprios, vale também ler o que expliquei sobre [vídeo feito com IA e monetização no YouTube](https://iadobrasil.com/video-com-ia-monetiza-no-youtube/), porque cada plataforma tem regras próprias.
+H2|erros-comuns|Erros comuns com o Muse Video 2
+P|IMGPH-erros
+UL|
+LI|**Confundir com o Muse agente.** Criar vídeos e fazer compras pelo WhatsApp são usos diferentes, com riscos diferentes.
+LI|**Achar que o preço da API é o preço do app.** Os US$ 0,08 por segundo valem para desenvolvedores; para o público, a Meta não informou.
+LI|**Esperar vídeos no chat do WhatsApp.** O anúncio fala em imagens com o novo modelo no chat da Meta AI, não em clipes.
+LI|**Usar foto de outra pessoa sem autorização.** Além do risco legal, a Meta já desativou um recurso por esse motivo.
+LI|**Pagar sites que prometem acesso antecipado.** O acesso oficial é pelo Muse, pela Meta AI ou pela API da própria Meta. Desconfie de quem cobra para "liberar" o recurso.
+LI|**Publicar sem assistir com som.** O áudio é gerado junto com a imagem; um som estranho pode estragar o vídeo.
+P|METODOPH
+FAQ|
+Q|O que é o Muse Video 2?^É o modelo de vídeo da Meta anunciado em 16/12/2026. Ele cria clipes de até 30 segundos com áudio sincronizado, junta várias cenas em uma história, estende clipes e aceita imagens ou vídeos de referência para manter personagens e estilo.
+Q|O Muse Video 2 é grátis?^A Meta não informou se o uso no app é grátis, pago ou limitado. O único preço oficial é o da API para desenvolvedores: US$ 0,08 por segundo de vídeo, contando o vídeo de entrada e o de saída.
+Q|O Muse Video 2 já funciona no Brasil?^A Meta não publicou a lista de países. A forma de confirmar é abrir o Muse ou a Meta AI na sua conta e verificar se as opções de criação de vídeo aparecem.
+Q|Qual a diferença entre o Muse Video 2 e o Muse Image 2?^O Muse Video 2 cria e edita vídeos com som. O Muse Image 2 cria e edita imagens, como retratos, produtos, cartazes e ilustrações, e também pode servir de referência visual para os vídeos.
+Q|Dá para criar vídeos com o Muse no WhatsApp?^O anúncio da Meta fala em criação e edição de imagens no chat da Meta AI do WhatsApp com o novo modelo. Não há menção a clipes de vídeo dentro da conversa.
+Q|Quanto custa um vídeo de 30 segundos na API?^US$ 2,40, pela tabela da Meta de US$ 0,08 por segundo. Com a PTAX de 18/12/2026 (R$ 5,6807), dá cerca de R$ 13,63, ou R$ 14,11 com IOF de 3,5% no cartão internacional.
+Q|Posso usar a foto de outra pessoa no Muse Video 2?^A Meta não publicou regras sobre o rosto de pessoas reais. No Brasil, o uso da imagem de alguém pode ser contestado, principalmente para fins comerciais. Use apenas imagens com autorização explícita.
+Q|Como saber se um vídeo foi feito com o Muse?^Segundo a Meta, os vídeos e imagens criados no Muse ou na Meta AI levam o Content Seal, uma marca d'água invisível que ajuda a identificar o conteúdo como gerado por IA.
+H2|fontes|Fontes consultadas
+UL|
+LI|[Meta Newsroom: anúncio do Muse Image 2 e do Muse Video 2](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/), publicado em 16/12/2026, atualizado em 17/12/2026, consultado em 19/12/2026 e 20/12/2026.
+LI|[Meta Research: Muse Video 2 e Muse Image 2](https://research.meta.ai/blog/muse-video2-and-image2), com os preços da API, consultado em 20/12/2026.
+LI|[Engadget: Muse agora cria e edita vídeos mais longos](https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos), fonte secundária, 16/12/2026, consultado em 20/12/2026.
+LI|[Tecnoblog: Meta Muse agora cria vídeos com múltiplas cenas](https://tecnoblog.net/noticias/meta-muse-agora-cria-videos-com-multiplas-cenas/), fonte secundária, 17/12/2026, consultado em 20/12/2026.
+LI|[Banco Central do Brasil: cotações e boletins (PTAX)](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes), PTAX de venda de 18/12/2026, consultado em 19/12/2026.
+LI|[Decreto 12.499/2025 (IOF)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12499.htm), consultado em 20/12/2026.
+LI|[Código Civil, artigo 20](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm), consultado em 20/12/2026.
+LI|[Lei Geral de Proteção de Dados (Lei 13.709/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), consultado em 20/12/2026.
