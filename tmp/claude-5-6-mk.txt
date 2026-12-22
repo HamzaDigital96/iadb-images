@@ -1,0 +1,183 @@
+PA|**Resposta rápida:** o Claude Opus 5.6 e o Claude Sonnet 5.6 foram lançados pela Anthropic em 21/12/2026, pelo mesmo preço dos modelos 5.5. Na API, o Opus 5.6 custa US$ 4 por milhão de tokens de entrada e US$ 20 de saída; o Sonnet 5.6, US$ 2 e US$ 10. O Sonnet 5.6 virou o modelo padrão do plano gratuito, e os dois estão em todos os planos pagos. Até 03/01/2027 às 21h (Brasília), o uso nos planos Pro, Max, Ultra, Team e Enterprise por assento conta pela metade nos limites de cinco horas e semanal, ou seja, até 2x mais uso, mas isso não vale para a API nem para o plano grátis. Há ainda um reset extra de limite, válido até 25/12 às 4h59 (Brasília). Os passes de convidado da promoção não valem no Brasil.
+TOC|
+P|Quase todo texto sobre o lançamento repete a mesma frase: "a Anthropic dobrou os limites". O detalhe que muda a sua semana está nas condições. O dobro não vale na API nem no plano gratuito, o reset extra expira na madrugada de Natal no horário de Brasília e os passes de convidado, que aparecem em várias manchetes, excluem o Brasil de forma explícita. Este guia junta o anúncio oficial, a central de ajuda e a documentação para desenvolvedores, converte os horários para Brasília e os preços para reais e separa o que está confirmado do que a Anthropic não informou.
+H2|o-que-sao|O que são o Claude Opus 5.6 e o Claude Sonnet 5.6?
+P|O Claude Opus 5.6 é o modelo mais capaz da linha Opus da Anthropic, e o Claude Sonnet 5.6 é o modelo intermediário, mais barato e mais rápido. Os dois foram anunciados em 21/12/2026, cerca de três meses depois das versões 5.5. A Anthropic descreve a dupla como modelos bem mais inteligentes para programação, análise e design, com salvaguardas fortes em áreas de alto risco.
+P|Segundo o anúncio oficial, o Opus 5.6 é uma melhora substancial sobre o Opus 5.5, principalmente em visão e noção espacial, e o Sonnet 5.6 eleva a qualidade de tarefas do dia a dia, como relatórios, revisões e correção de bugs. Os identificadores na API são `claude-opus-5-6` e `claude-sonnet-5-6`.
+H3|Opus ou Sonnet: qual é qual?
+UL|
+LI|**Opus 5.6:** para tarefas longas e difíceis, como programação complexa, modelagem 3D e leitura de gráficos e documentos densos.
+LI|**Sonnet 5.6:** para o volume do dia a dia, com metade do preço por token do Opus na API e presença no plano gratuito.
+H2|o-que-mudou|O que mudou do Claude 5.5 para o 5.6?
+P|O preço não mudou, o raciocínio passou a ficar sempre ligado nos dois modelos e o Sonnet 5.6 assumiu o plano gratuito. A tabela abaixo usa só o que está publicado nas páginas oficiais da Anthropic, consultadas em 22/12/2026.
+P|IMGPH-resumo
+T|Claude Opus 5.6 e Sonnet 5.6: fatos publicados pela Anthropic (consultado em 22/12/2026)
+R|Ponto^Claude Opus 5.6^Claude Sonnet 5.6
+R|Preço na API (entrada / saída, por milhão de tokens)^US$ 4 / US$ 20, igual ao Opus 5.5^US$ 2 / US$ 10, igual ao Sonnet 5.5
+R|Janela de contexto e saída máxima^1 milhão de tokens / 128 mil tokens^1 milhão de tokens / 128 mil tokens
+R|Data de corte do conhecimento^Outubro de 2026^Outubro de 2026
+R|Raciocínio (thinking)^Sempre ligado^Sempre ligado
+R|Modo rápido (fast mode)^US$ 8 / US$ 40, no Google Cloud; "em breve" na Claude Platform^Não anunciado
+R|Plano gratuito^A Anthropic não informou^Modelo padrão
+R|Planos pagos^Disponível^Disponível
+R|Desconto do Batch API^50% na entrada e na saída^Não verifiquei na página do Sonnet
+P|Para quem chega agora, dois termos: **token** é o pedaço de texto que o modelo lê ou escreve (uma palavra em português costuma virar um ou mais tokens), e **janela de contexto** é o quanto de texto o modelo consegue considerar de uma vez em uma conversa.
+H2|na-pratica|O que muda na prática para você?
+P|Para a maioria das pessoas, a mudança mais visível é o Sonnet 5.6 no plano gratuito e o limite dobrado nos planos pagos até 03/01. O resto depende do seu perfil.
+H3|Se você usa o Claude no plano gratuito
+P|Você passa a conversar com o Sonnet 5.6 por padrão. A Anthropic não disse se o Opus 5.6 aparece no plano grátis, e a promoção de limite dobrado não inclui o plano gratuito. Na prática: modelo melhor, mesmos limites de antes.
+H3|Se você assina Pro, Max ou Ultra
+P|Você tem os dois modelos e, até 03/01, cada uso conta pela metade nos limites de cinco horas e semanal. Também ganha o uso do computador no app para desktop e no Claude Code. Se você já se perguntou qual plano faz sentido, comparei os valores e limites em [Planos do Claude](https://iadobrasil.com/planos-do-claude/).
+H3|Se você é desenvolvedor
+P|Atenção redobrada: a documentação do Opus 5.6 lista mudanças que quebram código que já roda no Opus 5.5, e desligar o raciocínio agora retorna erro. Leia a seção para desenvolvedores mais abaixo antes de trocar o ID do modelo em produção.
+H3|Se você cria conteúdo ou design
+P|O destaque é o Claude 3D Builds, um novo tipo de artefato para criar, refinar e exportar modelos 3D, e a melhora em visão. O Opus 5.6 não é um gerador de imagens ou vídeos no sentido de um modelo de difusão: segundo a Anthropic, ele cria imagens e vídeos escrevendo código.
+H2|onde-usar|Quem pode usar o Claude Opus 5.6 e onde?
+P|Os dois modelos estão em todos os planos pagos e superfícies da Anthropic, e o Sonnet 5.6 é o padrão do plano gratuito. Para desenvolvedores, eles também estão na Amazon Web Services, no Google Cloud e no Microsoft Foundry.
+T|Onde usar o Claude Opus 5.6 e o Sonnet 5.6
+R|Onde^Opus 5.6^Sonnet 5.6
+R|App do Claude, plano gratuito^A Anthropic não informou^Sim, modelo padrão
+R|App do Claude, Pro, Max, Ultra, Team e Enterprise^Sim^Sim
+R|Claude Code^Sim^Sim, com custo cerca de 10% maior no esforço padrão
+R|API da Claude Platform^Sim, `claude-opus-5-6`^Sim, `claude-sonnet-5-6`
+R|AWS, Google Cloud e Microsoft Foundry^Sim^Sim
+R|Claude Duet^Em liberação gradual^Em liberação gradual
+P|No Claude Code, a Anthropic avisa que o Sonnet 5.6 custa cerca de 10% a mais no nível de esforço padrão, porque puxa mais ferramentas para o contexto. Com o esforço em Low, o custo cai e, segundo a empresa, o desempenho continua acima do Sonnet 5.5. Se você ainda não instalou o Claude Code, o passo a passo está em [Claude Code: como usar e instalar](https://iadobrasil.com/claude-code-como-usar/).
+H2|preco-em-reais|Quanto custa o Claude Opus 5.6 em reais?
+P|Na API, o Opus 5.6 custa cerca de R$ 22,70 por milhão de tokens de entrada e R$ 113,52 por milhão de saída, antes do IOF. A conta é minha: usei os preços oficiais em dólar e a cotação PTAX de venda do Banco Central de 21/12/2026, de R$ 5,6759. A última coluna soma o IOF de 3,5% para compras internacionais com cartão (Decreto 12.499/2025). Seu banco pode usar outra cotação.
+T|Preço da API do Claude 5.6 em reais (PTAX 21/12/2026, por milhão de tokens)
+R|Item^Em dólar^Em reais^Em reais com IOF de 3,5%
+R|Opus 5.6, entrada^US$ 4^R$ 22,70^R$ 23,50
+R|Opus 5.6, saída^US$ 20^R$ 113,52^R$ 117,49
+R|Sonnet 5.6, entrada^US$ 2^R$ 11,35^R$ 11,75
+R|Sonnet 5.6, saída^US$ 10^R$ 56,76^R$ 58,75
+R|Opus 5.6 modo rápido, entrada^US$ 8^R$ 45,41^R$ 47,00
+R|Opus 5.6 modo rápido, saída^US$ 40^R$ 227,04^R$ 234,98
+R|Opus 5.6, leitura de cache^US$ 0,20^R$ 1,14^R$ 1,17
+H3|Quanto custa uma tarefa típica?
+P|Para dar uma noção concreta, imaginei uma tarefa com 50 mil tokens de entrada (um documento longo ou um trecho grande de código) e 5 mil tokens de saída. É uma hipótese minha, não uma medição: o consumo real varia com o nível de esforço e com o tamanho da resposta.
+P|IMGPH-custo
+T|Custo estimado de uma tarefa com 50 mil tokens de entrada e 5 mil de saída (PTAX 21/12/2026)
+R|Modelo^Em dólar^Em reais com IOF^100 tarefas com IOF
+R|Sonnet 5.6^US$ 0,15^R$ 0,88^R$ 88,12
+R|Opus 5.6^US$ 0,30^R$ 1,76^R$ 176,24
+R|Opus 5.6 no Batch API (50% de desconto)^US$ 0,15^R$ 0,88^R$ 88,12
+R|Opus 5.6 modo rápido^US$ 0,60^R$ 3,52^R$ 352,48
+P|A leitura da tabela é simples: se a tarefa não precisa de resposta imediata, o Batch API deixa o Opus 5.6 pelo preço do Sonnet 5.6. Se precisa de velocidade, o modo rápido custa o dobro e, por enquanto, só existe no Google Cloud. Os preços dos planos do app em reais variam por loja e forma de pagamento; a Anthropic publica os valores em dólar.
+H2|limite-dobrado|Limite 2x do Claude até 3 de janeiro: quem recebe?
+P|Recebem o limite dobrado as contas pessoais Pro, Max e Ultra criadas antes de 21/12/2026 às 15h (Brasília), além das organizações Team e Enterprise por assento criadas antes desse horário. Segundo a central de ajuda da Anthropic, o uso passa a contar pela metade nos limites de cinco horas e semanal: a barra de uso que você já tinha continua lá, mas enche na metade da velocidade.
+P|IMGPH-quem
+H3|O que fica de fora do limite 2x
+UL|
+LI|Plano gratuito.
+LI|API, créditos de uso e outros créditos.
+LI|Uso por Amazon Bedrock, Claude Platform on AWS, Google Cloud e Microsoft Foundry.
+LI|Enterprise por uso, Enterprise com HIPAA e planos Enterprise de órgãos públicos, escolas e universidades públicas.
+LI|Contas sinalizadas por possível abuso, que podem ser excluídas.
+P|**Resposta direta:** se você usa o Claude pelo app (web, desktop, celular) ou pelo Claude Code em um plano pago elegível, o limite dobrado vale para você. Se você paga a API por token, nada muda no seu custo.
+H3|Os horários em Brasília
+P|A Anthropic publica tudo no horário do Pacífico. Em dezembro e janeiro, Brasília está 5 horas à frente, então converti cada data:
+T|Datas da promoção de fim de ano do Claude no horário de Brasília
+R|Evento^Horário do Pacífico (oficial)^Horário de Brasília
+R|Início do limite dobrado^21/12/2026, 11h^21/12/2026, 16h
+R|Corte para contas elegíveis^21/12/2026, 10h^21/12/2026, 15h
+R|Prazo para usar o reset extra^24/12/2026, 23h59^25/12/2026, 4h59
+R|Fim do limite dobrado^03/01/2027, 16h^03/01/2027, 21h
+P|IMGPH-linha
+H3|Assinantes pelo celular e usuários do Fable
+P|Quem assina pela App Store ou pelo Google Play também entra na promoção, segundo a central de ajuda. No plano Ultra verificado, que não tem limite de cinco horas, a promoção vale para o limite semanal. O uso do Fable conta pela metade nos planos Max, Ultra e nos assentos premium de Team e Enterprise; no Pro e nos assentos padrão, o Fable continua usando créditos de uso, que a promoção não cobre.
+H2|reset-extra|Como usar o reset extra de limite antes do Natal
+P|A maioria dos assinantes elegíveis ganhou um reset de limite que apaga o uso acumulado nos limites de cinco horas e semanal. Ele precisa ser usado até 25/12 às 4h59 (Brasília) e expira se não for usado. Os passos abaixo seguem a central de ajuda da Anthropic; não testei o fluxo.
+HOW|Como usar o reset extra de limite do Claude até 24/12 (horário do Pacífico).
+S|Confirme se você tem direito^O reset é só para planos iniciados, ou assentos adicionados, antes de 21/12 às 15h (Brasília). Organizações com HIPAA não recebem.
+S|Abra Configurações e depois Uso^O reset fica em Settings, aba Usage, no Claude web, no app para desktop ou no celular. A central de ajuda diz que a oferta pode levar alguns minutos para aparecer.
+S|Escolha a hora certa^O reset zera o uso, mas não muda os horários de renovação dos limites. Ele rende mais quando o seu limite semanal está quase cheio do que no começo da semana.
+S|Use o reset antes do prazo^Ative o reset até 24/12 às 23h59 no horário do Pacífico, que é 25/12 às 4h59 em Brasília.
+S|Evite mudar de plano até lá^Passar para um plano menor faz perder o reset. Mudar para ou de Team, ou cancelar e assinar de novo, também pode fazer perder.
+P|Se você usa créditos de uso ligados, a central de ajuda avisa que o reset pode não ser oferecido automaticamente quando você bate no limite, mas continua disponível em Configurações, na aba de uso.
+H2|aproveitar-limite|Como aproveitar o limite dobrado sem desperdiçar
+P|O limite dobrado dura 13 dias, então o ganho real vem de concentrar nesse período as tarefas pesadas que você vinha adiando. As sugestões abaixo são minha recomendação, não regras da Anthropic.
+OL|
+LI|**Faça agora as tarefas longas.** Revisar um projeto inteiro, refatorar um módulo grande ou analisar uma pilha de documentos gasta muito limite e cabe melhor nesta janela.
+LI|**Use o Sonnet 5.6 para o volume e o Opus 5.6 para o difícil.** Mesmo com o dobro, o Opus consome o limite mais rápido.
+LI|**No Claude Code, teste o esforço Low para tarefas simples.** A própria Anthropic diz que ele reduz o custo do Sonnet 5.6.
+LI|**Guarde o reset para o pico.** Use-o quando o limite semanal estiver perto do fim, antes do prazo de 25/12.
+LI|**Não conte com o dobro depois de 03/01.** Planeje entregas para que nada dependa do limite extra a partir das 21h desse dia.
+H3|Passes de convidado: por que não valem no Brasil
+P|Assinantes Max ganham um passe de convidado extra e Ultra ganham dois, desde que estejam assinando há pelo menos 31 dias e paguem pela web. Cada passe dá 7 dias de Pro a um amigo. Mas a central de ajuda da Anthropic lista o Brasil entre os países onde os passes de convidado não estão disponíveis, ao lado de União Europeia, Reino Unido, Índia e outros. A exclusão vale só para os passes; o limite dobrado vale normalmente para contas elegíveis no Brasil.
+H2|benchmarks|O que dizem os benchmarks do Claude Opus 5.6?
+P|Nos números divulgados pela própria Anthropic, o Opus 5.6 lidera a maioria dos testes de programação, mas não todos. Benchmarks publicados por quem vende o modelo são um ponto de partida, não um veredito: o melhor teste continua sendo a sua própria tarefa.
+T|Alguns benchmarks publicados pela Anthropic no anúncio de 21/12/2026
+R|Teste^Opus 5.6^Sonnet 5.6^GPT-6.3 Astra^Gemini 4 Neon
+R|Terminal-Bench 4.1^73,0%^67,9%^67,3%^65,2%
+R|FrontierCode 2.0 Main^57,6%^52,1%^44,1%^46,2%
+R|Artificial Analysis Intelligence Index v5.1^65^59^61^59
+R|AutomationBench 1.5^63,0%^50,0%^45,0%^71,0%
+R|HealthBench Professional^76,7%^76,1%^72,0%^75,1%
+P|Repare na linha do AutomationBench: ali o Gemini 4 Neon aparece na frente, com 71%, contra 63% do Opus 5.6. Incluí a linha justamente porque mostra que nenhum modelo vence em tudo. Para conferir qualquer afirmação de IA antes de confiar, uso o método do guia [como conferir resposta de IA](https://iadobrasil.com/como-conferir-resposta-de-ia/).
+H2|seguranca|Quando o Claude 5.6 manda seu pedido para um modelo antigo?
+P|O Claude 5.6 tem classificadores que, em alguns temas de alto risco, bloqueiam o pedido e o redirecionam para um modelo anterior em vez de simplesmente recusar. Isso significa que, nesses temas, a resposta pode vir de um modelo mais antigo, com as salvaguardas que ele já tinha.
+P|IMGPH-seguranca
+T|Para onde o Claude 5.6 redireciona pedidos bloqueados, segundo a Anthropic
+R|Tema^Opus 5.6 redireciona para^Sonnet 5.6 redireciona para
+R|Biologia^Opus 5^Sonnet 5.5
+R|Criptografia e matemática avançada^Opus 5.5^Sonnet 5.5
+R|Pesquisa de pré-treinamento de grandes modelos de linguagem^Opus 5.5^Sem esse classificador
+R|Imagens nocivas^Bloqueado, sem redirecionamento^Bloqueado, sem redirecionamento
+R|Cibersegurança^Mesmos classificadores dos modelos anteriores^Mesmos classificadores dos modelos anteriores
+P|O bloqueio de pesquisa de pré-treinamento é o ponto mais polêmico do lançamento: a Anthropic diz que quer limitar a disseminação de modelos perigosos, e críticos citados pela imprensa internacional, como o AOL, afirmam que a medida pode concentrar poder nos grandes laboratórios. Para quem trabalha com cibersegurança legítima, a Anthropic mantém o programa de verificação para esse público (Cyber Verification Program).
+H2|desenvolvedores|Para desenvolvedores: o que quebra ao trocar para o Opus 5.6?
+P|A documentação oficial lista oito mudanças que podem quebrar código que já roda no Opus 5.5. Antes de trocar `claude-opus-5-5` por `claude-opus-5-6` em produção, revise cada uma:
+OL|
+LI|Retenção de dados de 30 dias passa a ser exigida, exceto para organizações elegíveis (erro 400 na API).
+LI|Editar turnos anteriores da conversa retorna, por padrão, um erro 400 de conversa vinculada a outra conversa.
+LI|Saídas estruturadas podem parar sem seguir o seu schema, com o motivo de parada `schema_enforcement_failed`.
+LI|A maioria das palavras-chave de schema fora do padrão, como `nullable`, retorna erro 400.
+LI|No Amazon Bedrock, a ferramenta de uso do computador `computer_20251124` retorna erro; use `computer_toolset_20260801`.
+LI|Alguns nomes de servidor MCP retornam erro 400, como `localhost:8080`, por causa dos dois pontos.
+LI|Pedidos em modo rápido retornam erro quando o modo rápido não está disponível para aquele pedido.
+LI|A saída estendida em lote deixa de existir: `max_tokens` acima do limite padrão retorna erro.
+P|Além disso, o raciocínio fica sempre ligado nos dois modelos 5.6, e pedidos que tentam desligá-lo retornam erro. O controle passa a ser o nível de esforço: a documentação do Opus 5.6 diz que ele tem os mesmos cinco níveis do Opus 5.5, com `medium` como padrão.
+H2|novidades|3D Builds, Claude Duet e uso do computador
+P|Junto com os modelos, a Anthropic lançou ou ampliou três recursos que mudam o que dá para fazer no Claude.
+UL|
+LI|**Claude 3D Builds:** novo tipo de artefato para criar, refinar e exportar modelos 3D a partir de descrições.
+LI|**Claude Duet:** o agente proativo da Anthropic passa a receber os dois modelos 5.6 aos poucos. Expliquei o que é o Duet em [Claude Duet vs OpenAI Dots](https://iadobrasil.com/claude-duet-vs-openai-dots/).
+LI|**Uso do computador:** disponível nos planos Pro, Max e Ultra, no app para desktop e no Claude Code; em beta nos planos Team e Enterprise, onde o administrador precisa ativar.
+P|Se você acompanha a linha do tempo dos modelos Opus, o contexto do lançamento anterior está em [Claude Opus 5: lançamento e preços](https://iadobrasil.com/claude-opus-5-vazamento-honeycomb-eap/).
+H2|confirmado|O que está confirmado e o que a Anthropic não informou
+P|Separar o confirmado do não informado evita a maior parte dos erros que circulam em lançamentos. Esta é a lista em 22/12/2026:
+T|Claude 5.6: confirmado x não informado (22/12/2026)
+R|Ponto^Situação
+R|Preços da API iguais aos do 5.5^Confirmado
+R|Sonnet 5.6 como padrão do plano gratuito^Confirmado
+R|Limite 2x até 03/01/2027 em planos pagos elegíveis^Confirmado
+R|Reset extra até 24/12 (Pacífico)^Confirmado, para a maioria dos elegíveis
+R|Janela de 1 milhão de tokens e saída de 128 mil^Confirmado na documentação
+R|Passes de convidado no Brasil^Confirmado que não estão disponíveis
+R|Opus 5.6 no plano gratuito^A Anthropic não informou
+R|Preço dos planos do app em reais^A Anthropic não publica; varia por loja
+R|Modo rápido na Claude Platform^"Em breve", sem data
+R|Data de aposentadoria dos modelos 5.5^A Anthropic não informou; o anúncio diz que continuam disponíveis
+P|**Resposta direta:** o que mais importa para quem está no Brasil está confirmado: preços iguais, Sonnet 5.6 no grátis, limite dobrado até 03/01 às 21h e reset até 25/12 às 4h59. O que não existe para o Brasil são os passes de convidado.
+P|METODOPH
+FAQ|
+Q|O Claude Opus 5.6 é grátis?^A Anthropic não informou se o Opus 5.6 está no plano gratuito. O modelo padrão do plano grátis passou a ser o Sonnet 5.6. O Opus 5.6 está em todos os planos pagos e na API, por US$ 4 por milhão de tokens de entrada e US$ 20 de saída.
+Q|Qual a diferença entre o Claude Opus 5.6 e o Sonnet 5.6?^O Opus 5.6 é o modelo mais capaz, indicado para tarefas longas e difíceis. O Sonnet 5.6 custa metade do preço por token na API, é mais rápido e é o padrão do plano gratuito. Os dois têm janela de 1 milhão de tokens e raciocínio sempre ligado.
+Q|Até quando vale o limite dobrado do Claude?^Até 03/01/2027 às 16h no horário do Pacífico, que é 21h em Brasília. Depois disso, o uso volta a contar normalmente nos limites de cinco horas e semanal.
+Q|O limite dobrado vale no Brasil?^Sim, para contas elegíveis: planos Pro, Max, Ultra, Team e Enterprise por assento criados antes de 21/12/2026 às 15h de Brasília. O que não vale no Brasil são os passes de convidado para planos Max e Ultra.
+Q|O limite dobrado vale para a API do Claude?^Não. A central de ajuda da Anthropic exclui a API, os créditos de uso e o uso por Amazon Bedrock, Google Cloud, Microsoft Foundry e Claude Platform on AWS. Vale no Claude web, desktop, celular e no Claude Code.
+Q|Quanto custa o Claude Opus 5.6 em reais?^Na API, cerca de R$ 22,70 por milhão de tokens de entrada e R$ 113,52 de saída, pela PTAX de venda de 21/12/2026 (R$ 5,6759), sem IOF. Com IOF de 3,5% no cartão internacional, ficam R$ 23,50 e R$ 117,49.
+Q|Qual é a janela de contexto do Claude Opus 5.6?^1 milhão de tokens, com saída máxima de 128 mil tokens por resposta, segundo a documentação oficial da Anthropic. O Sonnet 5.6 tem os mesmos valores na tabela de comparação de modelos.
+Q|Dá para desligar o raciocínio do Claude 5.6?^Não. O raciocínio fica sempre ligado no Opus 5.6 e no Sonnet 5.6, e pedidos que tentam desligá-lo retornam erro. Para gastar menos, reduza o nível de esforço.
+Q|Por que o Claude 5.6 respondeu com um modelo antigo?^Em temas como biologia, criptografia e pesquisa de pré-treinamento, classificadores podem redirecionar o pedido para um modelo anterior, como o Opus 5 ou o Opus 5.5. É uma medida de segurança descrita no anúncio oficial.
+H2|fontes|Fontes consultadas
+UL|
+LI|[Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), publicado em 21/12/2026, consultado em 22/12/2026.
+LI|[Central de ajuda do Claude: promoção de uso de fim de ano 2026](https://support.claude.com/en/articles/19096155), consultado em 22/12/2026.
+LI|[Documentação: visão geral do Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview), consultado em 22/12/2026.
+LI|[Documentação: o que há de novo no Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6), consultado em 22/12/2026.
+LI|[Banco Central do Brasil: cotação PTAX do dólar](https://ptax.bcb.gov.br/ptax_internet/consultarUltimaCotacaoDolar.do), PTAX de venda de 21/12/2026 (R$ 5,6759), consultado em 22/12/2026.
+LI|[Decreto 12.499/2025 (IOF)](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12499.htm), consultado em 22/12/2026.
+LI|[AOL: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model](https://www.aol.com/articles/anthropic-launches-claude-opus-5-214847000.html), fonte secundária, 21/12/2026, consultado em 22/12/2026.
+LI|[Reuters, via Yahoo: Anthropic launches Claude 5.6 models with tighter safeguards](https://tech.yahoo.com/ai/claude/articles/anthropic-launches-claude-5-6-193849483.html), fonte secundária, 21/12/2026, consultado em 22/12/2026.
